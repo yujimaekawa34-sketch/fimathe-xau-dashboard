@@ -24,3 +24,15 @@ Date reviewed: 2026-11-24
 - Include spread, commission, swaps, slippage, latency sensitivity; compare 15/20/30-point spread thresholds and realistic slippage scenarios.
 - Report trade count, expectancy/R, profit factor, max drawdown, consecutive losses, time-in-market, and sensitivity/overfit checks.
 - Demo forward test before considering any real-money use. No profitability promise.
+
+## Atualização de pesquisa — 08/12/2026
+
+### Fonte pública consultada nesta sessão
+- Fimathe Hub / página pública da sala ao vivo: https://acesso.fimathehub.com/ . A página descreve uma rotina apresentada pelo próprio serviço: leitura de contexto, marcação da zona neutra, espera por gatilho, entrada com stop/alvo definidos e encerramento da sessão após alvo ou stop. É descrição comercial do serviço e não documentação técnica completa do método.
+
+### Classificação
+- **Declarado pela fonte:** contexto, zona neutra, espera por gatilho e definição prévia de entrada/stop/alvo fazem parte da rotina descrita.
+- **Interpretação de engenharia:** esses conceitos podem futuramente ser representados por limites de canal, estado de espera e gatilho de rompimento/reteste, mas isso não comprova que tal fórmula reproduza as regras exatas do mentor.
+- **Lacunas:** critérios matemáticos de marcação, fases, subciclos, M, surfada, costurada, filtros de lateralização e exceções de gestão não foram estabelecidos de forma suficiente nesta consulta.
+
+Nenhum vídeo foi declarado como assistido integralmente nesta sessão. Não há validação estatística da metodologia nem evidência de rentabilidade.
